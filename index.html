@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <title>Вайбометр</title>
+  <meta name="description" content="Шуточный измеритель вайба вечеринки. Работает без сети." />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0B0D17" />
+
+  <!-- iOS: установка на рабочий стол, полноэкранный режим -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Вайбометр" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=1" />
+  <link rel="apple-touch-icon" sizes="192x192" href="icons/icon-192.png?v=1" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=1" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=1" />
+
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div id="root">
+    <div id="boot" class="boot"><div class="boot-spinner"></div></div>
+  </div>
+
+  <script>
+    // Регистрируем service worker — без него нет офлайна. Путь относительный,
+    // поэтому scope совпадает с папкой приложения (корень или подпапка Pages).
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      });
+    }
+  </script>
+  <script src="app.js" defer></script>
+</body>
+</html>

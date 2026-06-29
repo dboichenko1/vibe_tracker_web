@@ -1,0 +1,9 @@
+Fredoka-var.ttf
+---------------
+Гарнитура «Fredoka» (variable). Авторы: Milena Brandão, Hafontia.
+Лицензия: SIL Open Font License, Version 1.1 (OFL-1.1).
+Источник: https://fonts.google.com/specimen/Fredoka
+
+Шрифт распространяется по свободной лицензии OFL-1.1, которая разрешает
+встраивание и распространение в составе приложений (в т.ч. в публичных
+репозиториях). Полный текст лицензии: https://openfontlicense.org
